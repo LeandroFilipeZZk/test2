@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Goiás Group - Azul Marinho Profundo como fundo principal */
+    --background: 207 100% 17%;
+    --foreground: 0 0% 100%;
+
+    /* Verde Escuro para cards */
+    --card: 139 20% 28%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 207 100% 17%;
+    --popover-foreground: 0 0% 100%;
+
+    /* Verde Limão Vibrante como cor primária */
+    --primary: 78 100% 37%;
+    --primary-foreground: 0 0% 13%;
+    
+    --primary-glow: 78 100% 47%;
+
+    /* Verde Escuro Corporativo como secundária */
+    --secondary: 139 20% 28%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Muted usando tons de verde escuro */
+    --muted: 139 20% 38%;
+    --muted-foreground: 0 0% 75%;
+
+    /* Verde Limão como accent */
+    --accent: 78 100% 37%;
+    --accent-foreground: 0 0% 13%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Bordas em verde escuro suave */
+    --border: 139 20% 38%;
+    --input: 139 20% 38%;
+    --ring: 78 100% 37%;
+
+    --radius: 0.75rem;
+
+    /* Gradiente Institucional Goiás Group */
+    --gradient-primary: linear-gradient(90deg, hsl(139 20% 28%), hsl(78 100% 37%));
+    --gradient-hero: linear-gradient(180deg, hsl(207 100% 17%) 0%, hsl(139 20% 28%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(139 20% 28%) 0%, hsl(207 100% 17%) 100%);
+    
+    --shadow-glow: 0 0 40px hsl(78 100% 37% / 0.4);
+    --shadow-glow-accent: 0 0 40px hsl(78 100% 47% / 0.4);
+    --shadow-elegant: 0 10px 30px -10px hsl(0 0% 0% / 0.5);
+    
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
